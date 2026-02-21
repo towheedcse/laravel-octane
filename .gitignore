@@ -1,0 +1,42 @@
+# OS / Logs
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+/auth.json
+
+# IDEs
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# PHP / Laravel
+.phpactor.json
+.phpunit.result.cache
+/.phpunit.cache
+
+# Node
+/node_modules
+/public/build
+/public/hot
+
+# Composer
+/vendor
+
+# Storage (ignore content, not structure)
+/storage/*.key
+/storage/app/*
+/storage/framework/*
+/storage/logs/*
+
+# Public storage symlink (optional)
+/public/storage/*
+
+# Homestead
+Homestead.json
+Homestead.yaml
